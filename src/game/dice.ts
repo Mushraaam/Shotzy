@@ -1,3 +1,7 @@
+/*
+ * Handles dice generation, holding and rerolling.
+ */
+
 import type { DiceValue, Die } from "./types";
 
 export const DICE_COUNT = 6
