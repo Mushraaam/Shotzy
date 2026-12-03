@@ -1,4 +1,5 @@
 # Shotzy
+[![CI](https://github.com/Mushraaam/Shotzy/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Mushraaam/Shotzy/actions/workflows/ci.yml)
 
 A party dice game inspired by Yatzy, with six dice, three rolls per turn and 14 rounds of different combinations.
 
