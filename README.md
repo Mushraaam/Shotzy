@@ -57,3 +57,12 @@ See [RULES.md](RULES.md).
 ## Project status
 
 Currently under development.
+
+
+## License
+
+Copyright (c) 2026 Sander Ahlgren
+
+Shotzy is licensed under the GNU General Public License v3.0 only.
+See [LICENSE](LICENSE) for details.
+
