@@ -26,6 +26,18 @@ Open `http://localhost:5173` in your browser.
 
 ## Development
 
+Run the tests:
+
+```bash
+npm run test
+```
+
+Run the tests in watch mode:
+
+```bash
+npm run test:watch
+```
+
 Check the code:
 
 ```bash
