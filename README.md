@@ -51,6 +51,14 @@ Build the project:
 npm run build
 ```
 
+
+### Releases
+
+Commits to `main` follow [Conventional Commits](https://www.conventionalcommits.org/).
+[Release Please](https://github.com/googleapis/release-please) automatically
+manages version numbers, changelogs and GitHub releases.
+
+
 ## Game rules
 
 See [RULES.md](RULES.md).
