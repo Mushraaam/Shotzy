@@ -1,0 +1,44 @@
+.dice {
+    width: 90px;
+    height: 90px;
+    padding: 12px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+
+    grid-template-areas: 
+        "pip1 pip2 pip3"
+        "pip4 pip5 pip6"
+        "pip7 pip8 pip9";
+    
+    place-items: center;
+
+    background-color: #f5f0ff;
+    border: 2px solid #a78bfa;
+    border-radius: 16px;
+    box-shadow: 0 5px 0 #554269;
+
+    cursor: pointer;
+}
+
+.pip {
+    width: 14px;
+    height: 14px;
+    background-color: #241938;
+    border-radius: 50%;
+}
+
+.dice.unrolled {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #292333;
+    border-color: #62576f;
+    color: #9385a6;
+
+    font-size: 32px;
+    font-weight: bold;
+    cursor: default;
+}
