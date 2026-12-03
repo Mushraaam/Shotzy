@@ -2,3 +2,9 @@ main {
   text-align: center;
   padding: 2rem;
 }
+
+.dice-preview {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}

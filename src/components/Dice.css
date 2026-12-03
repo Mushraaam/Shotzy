@@ -42,3 +42,9 @@
     font-weight: bold;
     cursor: default;
 }
+
+.dice.held {
+    background-color: #a78bfa;
+    border-color: #d8b4fe;
+    box-shadow: 0 5px 0 #6d48ae;
+}

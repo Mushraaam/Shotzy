@@ -26,11 +26,18 @@ export default function Dice({ die, onClick}: DiceProps) {
 
     const position = PIP_POSITIONS[die.value]
 
+    let className = 'dice'
+
+    if (die.held) {
+        className = 'dice held'
+    }
+
     return (
         <button
-            className="dice"
+            className={className}
             onClick={onClick}
             aria-label={`Die showing ${die.value}`}
+            aria-pressed={die.held}
         >
             {position.map(position => (
                 <span
