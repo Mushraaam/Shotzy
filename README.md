@@ -1,5 +1,9 @@
 # Shotzy
+
 [![CI](https://github.com/Mushraaam/Shotzy/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Mushraaam/Shotzy/actions/workflows/ci.yml)
+[![Version](https://img.shields.io/github/package-json/v/Mushraaam/Shotzy?color=blue)](https://github.com/Mushraaam/Shotzy/releases)
+[![License](https://img.shields.io/github/license/Mushraaam/Shotzy?color=blue)](LICENSE)
+
 
 A party dice game inspired by Yatzy, with six dice, three rolls per turn and 14 rounds of different combinations.
 
@@ -51,6 +55,13 @@ Build the project:
 npm run build
 ```
 
+Generate a test coverage report:
+
+```bash
+npm run test:coverage
+```
+
+The HTML coverage report is available in `coverage/index.html`
 
 ### Releases
 
