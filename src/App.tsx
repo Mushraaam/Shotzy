@@ -1,19 +1,18 @@
+import { useState } from 'react'
 import './App.css'
 import DiceBoard from './components/DiceBoard.tsx'
 import type { Die } from './game/types.ts'
+import { createDice, rollDice, toggleHold } from './game/dice.ts'
 
 function App() {
-  const dice: Die[] = [
-      { value: 1, held: false },
-      { value: 2, held: true },
-      { value: 3, held: false },
-      { value: 4, held: false },
-      { value: 5, held: true },
-      { value: 6, held: false }
-  ]
+  const [dice, setDice] = useState<Die[]>(createDice)
+
+  function handleRoll() {
+    setDice(rollDice(dice))
+  }
   
   function handleDiceClick(index: number) {
-    console.log(`Die ${index + 1} clicked`)
+    setDice(previousDice => toggleHold(previousDice, index))
   }
 
   return (
@@ -24,6 +23,13 @@ function App() {
           dice={dice}
           onDiceClick={handleDiceClick}
       />
+
+      <button
+          className="roll-button"
+          onClick={handleRoll}
+      >
+          Roll dice
+      </button>
     </main>
   )
 }
