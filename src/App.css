@@ -2,3 +2,27 @@ main {
   text-align: center;
   padding: 2rem;
 }
+
+.roll-button {
+  margin-top: 32px;
+  padding: 14px 32px;
+
+  background-color: #a78bfa;
+  color: #241938;
+
+  border: none;
+  border-radius: 12px;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+.roll-button:hover {
+  background-color: #c4b5fd;
+}
+
+.roll-button:active {
+  transform: translateY(2px);
+}
