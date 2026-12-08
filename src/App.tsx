@@ -1,47 +1,29 @@
 import './App.css'
-import Dice from './components/Dice.tsx'
+import DiceBoard from './components/DiceBoard.tsx'
 import type { Die } from './game/types.ts'
 
 function App() {
-    const unrolledDie: Die = {
-      value: null,
-      held: false
-    }
-
-    const rolledDie: Die = {
-      value: 5,
-      held: false
-    }
-
-    const heldDie: Die = {
-      value: 5,
-      held: true
-    }
+  const dice: Die[] = [
+      { value: 1, held: false },
+      { value: 2, held: true },
+      { value: 3, held: false },
+      { value: 4, held: false },
+      { value: 5, held: true },
+      { value: 6, held: false }
+  ]
   
-  function handleDiceClick() {
-    console.log('Die clicked')
+  function handleDiceClick(index: number) {
+    console.log(`Die ${index + 1} clicked`)
   }
 
   return (
     <main>
       <h1>Shotzy</h1>
 
-      <div className="dice-preview">
-          <Dice
-              die={unrolledDie}
-              onClick={handleDiceClick}
-          />
-
-          <Dice
-              die={rolledDie}
-              onClick={handleDiceClick}
-          />
-
-          <Dice
-              die={heldDie}
-              onClick={handleDiceClick}
-          />
-      </div>
+      <DiceBoard
+          dice={dice}
+          onDiceClick={handleDiceClick}
+      />
     </main>
   )
 }
